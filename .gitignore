@@ -1,0 +1,23 @@
+# 密钥与本地配置
+.env
+.env.*
+*.pem
+*.key
+kaggle.json
+cookies*.json
+# 依赖与缓存
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+# Blender 备份
+*.blend1
+*.blend2
+# 构建产物
+electron/dist/
+daguanyuan-h5.zip
+# 临时
+/tmp/
+*.tmp
+story/剧本/simulate_part_*.json
