@@ -1,0 +1,196 @@
+{
+ "time": "2026-12-19T07:40:04.120Z",
+ "total": 102,
+ "byOwner": {
+  "baochai": 3,
+  "cross": 19,
+  "jialan": 3,
+  "liwan": 5,
+  "miaoyu": 3,
+  "mingyan": 3,
+  "pinger": 5,
+  "qingwen": 10,
+  "qinkeqing": 5,
+  "siqi": 5,
+  "tanchun": 4,
+  "xiangling": 6,
+  "xichun": 5,
+  "xiren": 9,
+  "yingchun": 2,
+  "yinger": 3,
+  "yuanchun": 5,
+  "yuanyang": 4,
+  "zijuan": 3
+ },
+ "decisions": {
+  "1": [
+   "✓ 晴雯出场的 16 条里没有被逐/夭亡情节"
+  ],
+  "2": [
+   "✓ 袭人第78–85天不出场（含她的 28 条均避开）",
+   "✓ 作息：袭人第80天不在场；第86天回园守孝"
+  ],
+  "3": [
+   "✓ 卧病者只在自己住处的事件里出场（第四节逐时段执行；作息 index.js 同一规则）"
+  ],
+  "4": [
+   "✓ 第36天：错诉肺腑(辰巳)→挨打探伤园事(午未，贾母此刻在yihong)→托丸药(午未)→木樨清露(申酉，限第36天)→送旧帕(戌)",
+   "✓ 第42天 香菱01(未) 与 袭人06(酉,戌) 错开，中间隔一个时辰"
+  ],
+  "5": [
+   "✓ 配角事件 hang 齐全（37 条），cast 只列出场者"
+  ],
+  "6": [
+   "✓ 誓绝(03)只在鸳鸯阶段6/7或(阶段0且凤姐15–18)触发——这些局里GEV0708夜访永不可能；不发誓版(04)在其余阶段；03/04 以 nf_yuanyang_huimu 互斥；枫树下(02)不含誓言"
+  ],
+  "7": [
+   "✓ 惜春03 带 aftermath：入画次日起不在场；送走后再无入画出场的事件"
+  ],
+  "8": [
+   "✓ 凤姐小月卧病第87–89天（元宵第86天之后、探春04 第88–89天之前开始），探春04 requires.status 要求凤姐卧病"
+  ],
+  "9": [
+   "✓ 作息可卿阶段表 [0,1,2,3,4,5,6,7,8,9,10,99]（含 3、4、6、7）"
+  ],
+  "10": [
+   "✓ 司棋03 第65天子时紫菱洲夜检，宝玉不在场的过场，接在第64天抄检之后"
+  ],
+  "11": [
+   "✓ 可卿05 结尾不点明通灵玉"
+  ],
+  "12": [
+   "✓ 迎春02 窗口第55–85天，季节 autumn,winter，冬天用 linesBySeason.winter"
+  ],
+  "13": [
+   "✓ 李纨05 只有宝玉一人赴考（贾兰只说“等我大了也下场”）"
+  ]
+ },
+ "errors": [],
+ "warns": [
+  "NEV-X-01: autumn天触发时对白里有“夏天”（summer的字眼）",
+  "NEV-zijuan-01: spring天触发时对白里有“秋天”（autumn的字眼）",
+  "NEV-X-06: miaoyu 有 6/18 个时段撞园事：第66天申时已有当天园事在ouxiang（原作：黛玉阶段≤4 且 day mod 3=0 ）（运行时让开）",
+  "NEV-yingchun-02: yingchun 有 2/62 个时段撞园事：第74天午时已有当天园事在luxue（芦雪庵即景联句（原著第50回迎春也联了句））（运行时让开）",
+  "NEV-X-01: baochai 与 NEV-X-03 时段重叠（如第51天辰时），地点不同（运行时先到先得）",
+  "NEV-X-01: baochai 与 NEV-xiangling-02 时段重叠（如第52天辰时），地点不同（运行时先到先得）",
+  "NEV-X-03: baochai 与 NEV-xiangling-02 时段重叠（如第52天辰时），地点不同（运行时先到先得）",
+  "NEV-X-02: baochai 与 NEV-yinger-02 时段重叠（如第37天未时），地点不同（运行时先到先得）",
+  "NEV-X-06: miaoyu 与 NEV-miaoyu-03 时段重叠（如第60天未时），地点不同（运行时先到先得）",
+  "NEV-X-11: baochai 与 NEV-yinger-03 时段重叠（如第84天午时），地点不同（运行时先到先得）",
+  "NEV-liwan-05: liwan 与 NEV-tanchun-04 时段重叠（如第89天辰时），地点不同（运行时先到先得）"
+ ],
+ "infos": [
+  "NEV-pinger-01: 挂在 xifeng 线上，她本场不出场（cast 只列真正出场者）",
+  "NEV-pinger-02: 挂在 xifeng 线上，她本场不出场（cast 只列真正出场者）",
+  "NEV-pinger-03: 挂在 xifeng 线上，她本场不出场（cast 只列真正出场者）",
+  "NEV-pinger-04: 挂在 xifeng 线上，她本场不出场（cast 只列真正出场者）",
+  "NEV-xiangling-01: 挂在 baochai 线上，她本场不出场（cast 只列真正出场者）",
+  "NEV-yinger-01: 挂在 baochai 线上，她本场不出场（cast 只列真正出场者）",
+  "NEV-zijuan-01: 挂在 daiyu 线上，她本场不出场（cast 只列真正出场者）",
+  "NEV-zijuan-02: 挂在 daiyu 线上，她本场不出场（cast 只列真正出场者）"
+ ],
+ "slotOK": {
+  "NEV-baochai-01": 10,
+  "NEV-baochai-02": 2,
+  "NEV-baochai-03": 4,
+  "NEV-X-01": 10,
+  "NEV-X-02": 16,
+  "NEV-X-03": 8,
+  "NEV-X-04": 12,
+  "NEV-X-05": 6,
+  "NEV-X-06": 12,
+  "NEV-X-07": 1,
+  "NEV-X-08": 60,
+  "NEV-X-09": 1,
+  "NEV-X-10": 6,
+  "NEV-X-11": 4,
+  "NEV-X-12": 6,
+  "NEV-X-13": 2,
+  "NEV-X-14": 1,
+  "NEV-X-15": 4,
+  "NEV-X-16": 3,
+  "NEV-X-17": 3,
+  "NEV-X-18": 2,
+  "NEV-X-19": 2,
+  "NEV-jialan-01": 8,
+  "NEV-jialan-02": 6,
+  "NEV-jialan-03": 7,
+  "NEV-liwan-01": 9,
+  "NEV-liwan-02": 17,
+  "NEV-liwan-03": 8,
+  "NEV-liwan-04": 4,
+  "NEV-liwan-05": 6,
+  "NEV-miaoyu-01": 6,
+  "NEV-miaoyu-02": 10,
+  "NEV-miaoyu-03": 18,
+  "NEV-mingyan-01": 8,
+  "NEV-mingyan-02": 8,
+  "NEV-mingyan-03": 6,
+  "NEV-pinger-01": 4,
+  "NEV-pinger-02": 8,
+  "NEV-pinger-03": 4,
+  "NEV-pinger-04": 4,
+  "NEV-pinger-05": 4,
+  "NEV-qingwen-01": 21,
+  "NEV-qingwen-02": 2,
+  "NEV-qingwen-03": 2,
+  "NEV-qingwen-04": 3,
+  "NEV-qingwen-05": 2,
+  "NEV-qingwen-06": 4,
+  "NEV-qingwen-07": 4,
+  "NEV-qingwen-08": 2,
+  "NEV-qingwen-09": 6,
+  "NEV-qingwen-10": 9,
+  "NEV-qinkeqing-01": 12,
+  "NEV-qinkeqing-02": 20,
+  "NEV-qinkeqing-03": 24,
+  "NEV-qinkeqing-04": 21,
+  "NEV-qinkeqing-05": 26,
+  "NEV-siqi-01": 12,
+  "NEV-siqi-02": 12,
+  "NEV-siqi-03": 1,
+  "NEV-siqi-04": 6,
+  "NEV-siqi-05": 3,
+  "NEV-tanchun-01": 10,
+  "NEV-tanchun-02": 2,
+  "NEV-tanchun-03": 6,
+  "NEV-tanchun-04": 4,
+  "NEV-xiangling-01": 1,
+  "NEV-xiangling-02": 12,
+  "NEV-xiangling-03": 14,
+  "NEV-xiangling-04": 16,
+  "NEV-xiangling-05": 2,
+  "NEV-xiangling-06": 3,
+  "NEV-xichun-01": 6,
+  "NEV-xichun-02": 6,
+  "NEV-xichun-03": 6,
+  "NEV-xichun-04": 6,
+  "NEV-xichun-05": 2,
+  "NEV-xiren-01": 4,
+  "NEV-xiren-02": 4,
+  "NEV-xiren-03": 2,
+  "NEV-xiren-04": 2,
+  "NEV-xiren-05": 8,
+  "NEV-xiren-06": 2,
+  "NEV-xiren-07": 6,
+  "NEV-xiren-08": 2,
+  "NEV-xiren-09": 6,
+  "NEV-yingchun-01": 15,
+  "NEV-yingchun-02": 60,
+  "NEV-yinger-01": 20,
+  "NEV-yinger-02": 2,
+  "NEV-yinger-03": 22,
+  "NEV-yuanchun-01": 6,
+  "NEV-yuanchun-02": 14,
+  "NEV-yuanchun-03": 16,
+  "NEV-yuanchun-04": 12,
+  "NEV-yuanchun-05": 4,
+  "NEV-yuanyang-01": 18,
+  "NEV-yuanyang-02": 8,
+  "NEV-yuanyang-03": 8,
+  "NEV-yuanyang-04": 8,
+  "NEV-zijuan-01": 20,
+  "NEV-zijuan-02": 20,
+  "NEV-zijuan-03": 10
+ }
+}

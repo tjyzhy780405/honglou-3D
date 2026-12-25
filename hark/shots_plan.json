@@ -1,0 +1,510 @@
+{
+"out": [
+[
+"zhengmen",
+"大观园正门",
+{
+"cam": [
+0,
+9,
+141
+],
+"tgt": [
+0,
+10,
+121
+]
+}
+],
+[
+"qujing",
+"曲径通幽",
+{
+"cam": [
+2.5,
+8.3,
+108.5
+],
+"tgt": [
+1.2,
+7.6,
+96
+]
+}
+],
+[
+"qinfangting",
+"沁芳亭",
+{
+"cam": [
+0.2,
+4.4,
+64
+],
+"tgt": [
+0.2,
+4.4,
+52
+]
+}
+],
+[
+"xiaoxiang",
+"潇湘馆",
+{
+"cam": [
+-61,
+3.4,
+118.5
+],
+"tgt": [
+-61,
+4.2,
+110
+]
+}
+],
+[
+"daoxiang",
+"稻香村",
+{
+"cam": [
+-109,
+1.55,
+-69.5
+],
+"tgt": [
+-109,
+3.3,
+-71.06
+],
+"fov": 72
+}
+],
+[
+"liaoting",
+"蓼汀花溆",
+{
+"cam": [
+-62.5,
+3.6,
+-85.5
+],
+"tgt": [
+-62.5,
+4.0,
+-97
+]
+}
+],
+[
+"hengwu",
+"蘅芜苑",
+{
+"cam": [
+-70,
+3.0,
+-118.5
+],
+"tgt": [
+-70,
+3.6,
+-127
+]
+}
+],
+[
+"xingqin",
+"省亲别墅",
+{
+"cam": [
+0,
+6,
+-30
+],
+"tgt": [
+0,
+8,
+-50
+]
+}
+],
+[
+"yihong",
+"怡红院",
+{
+"cam": [
+75.5,
+3.0,
+158.05
+],
+"tgt": [
+84,
+3.6,
+158.05
+]
+}
+],
+[
+"qinfangzha",
+"沁芳闸",
+{
+"b": "qinfangzha",
+"cam": [
+6.5,
+3.0,
+25
+],
+"tgt": [
+6.5,
+3.2,
+17.45
+]
+}
+],
+[
+"dicui",
+"滴翠亭",
+{
+"b": "dicui",
+"cam": [
+4.5,
+2.6,
+7.5
+],
+"tgt": [
+0,
+3.3,
+1.95
+]
+}
+],
+[
+"qiushuang",
+"秋爽斋",
+{
+"cam": [
+-86,
+3.0,
+26.5
+],
+"tgt": [
+-86,
+4.0,
+17.3
+]
+}
+],
+[
+"ouxiang",
+"藕香榭",
+{
+"b": "ouxiang",
+"cam": [
+0,
+3.5,
+14
+],
+"tgt": [
+0,
+3,
+3
+]
+}
+],
+[
+"nuanxiang",
+"暖香坞",
+{
+"cam": [
+-56,
+2.8,
+44
+],
+"tgt": [
+-56,
+3.1,
+35.6
+]
+}
+],
+[
+"zilingzhou",
+"紫菱洲",
+{
+"cam": [
+99,
+5,
+12
+],
+"tgt": [
+99,
+3.5,
+0
+]
+}
+],
+[
+"longcui",
+"栊翠庵",
+{
+"b": "longcui",
+"cam": [
+0,
+3.2,
+17
+],
+"tgt": [
+0,
+4,
+9.5
+]
+}
+],
+[
+"luxue",
+"芦雪庵",
+{
+"b": "luxue",
+"cam": [
+0,
+1.55,
+4.65
+],
+"tgt": [
+0,
+2.85,
+3.08
+],
+"fov": 72
+}
+],
+[
+"tubi",
+"凸碧山庄",
+{
+"cam": [
+80,
+15.5,
+-117
+],
+"tgt": [
+80,
+16.2,
+-126
+]
+}
+],
+[
+"aojing",
+"凹晶馆",
+{
+"cam": [
+83,
+4.0,
+-74
+],
+"tgt": [
+83,
+4.4,
+-83
+]
+}
+],
+[
+"hongxiang",
+"红香圃",
+{
+"b": "hongxiang",
+"cam": [
+0,
+2.8,
+4.5
+],
+"tgt": [
+0,
+3.1,
+-4.55
+]
+}
+],
+[
+"miaohui",
+"龙头寺",
+{
+"b": "miaohui",
+"cam": [
+0,
+3.4,
+27.5
+],
+"tgt": [
+0,
+3.4,
+18
+]
+}
+],
+[
+"kaochang",
+"试院",
+{
+"b": "kaochang",
+"cam": [
+0,
+2.6,
+19
+],
+"tgt": [
+0,
+2.7,
+11.7
+]
+}
+]
+],
+"in": [
+[
+"yihong",
+"yihong_in",
+0,
+""
+],
+[
+"xiaoxiang",
+"xiaoxiang_in",
+0,
+"shufang"
+],
+[
+"xiaoxiang",
+"xiaoxiang_in",
+1,
+"woshi",
+{
+"back": 0.9,
+"side": 0.6
+}
+],
+[
+"daoxiang",
+"daoxiang_in",
+0,
+""
+],
+[
+"hengwu",
+"hengwu_in",
+0,
+""
+],
+[
+"xingqin",
+"daguan_in",
+0,
+"guanen"
+],
+[
+"xingqin",
+"daguan_in",
+1,
+"zhuijin"
+],
+[
+"xingqin",
+"daguan_in",
+2,
+"hanfang"
+],
+[
+"qiushuang",
+"qiushuang_in",
+0,
+"xiaocui"
+],
+[
+"qiushuang",
+"qiushuang_in",
+1,
+"tanchun"
+],
+[
+"ouxiang",
+"ouxiang_in",
+0,
+""
+],
+[
+"nuanxiang",
+"nuanxiang_in",
+0,
+""
+],
+[
+"zilingzhou",
+"zilingzhou_in",
+0,
+"woshi"
+],
+[
+"zilingzhou",
+"zilingzhou_in",
+1,
+"shufang"
+],
+[
+"longcui",
+"longcui_in",
+0,
+"fodian"
+],
+[
+"longcui",
+"longcui_in",
+1,
+"chantang"
+],
+[
+"luxue",
+"luxue_in",
+0,
+""
+],
+[
+"tubi",
+"tubi_in",
+0,
+""
+],
+[
+"aojing",
+"aojing_in",
+0,
+""
+],
+[
+"hongxiang",
+"hongxiang_in",
+0,
+""
+],
+[
+"miaohui",
+"miaohui_in",
+0,
+"fodian"
+],
+[
+"miaohui",
+"miaohui_in",
+1,
+"chantang"
+],
+[
+"kaochang",
+"kaochang_in",
+0,
+""
+]
+]
+}

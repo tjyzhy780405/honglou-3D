@@ -1,0 +1,1908 @@
+{
+ "note": "查看器用：全员列表、颜色、阶段选项、地点与坐标、季节（由 index.js 生成，2026-12-19 fix4 重生成 roster、新增 standinRules/displayHints；2026-12-19 天数均衡后再重生成 roster，内容无变化——均衡只改了 NEV 的天数/时辰并补 3 条交叉戏，NEV 不进本文件，查看器照旧从 zuoxi_bundle.js 的 NEV_ALL 取）；2026-12-20 结局分支收尾：重生成 roster（内容无变化；湘云阶段14 改为逐槽标不在场、黄昏终南仙境那一槽在场，只影响 whereIs，不进 roster），新增 endingRules、displayHints.endingNev；2026-12-20 结局分支收尾：重生成 roster（湘云阶段14 改为逐槽标不在场，黄昏终南仙境那一槽在场），新增 endingRules、displayHints.endingNev。没有“园外”：status=offstage（visible=false）的人不在任何场景，查看器应隐藏或置灰，at 只是锚点。",
+ "seasons": {
+  "spring": {
+   "cn": "春",
+   "days": [
+    1,
+    23
+   ]
+  },
+  "summer": {
+   "cn": "夏",
+   "days": [
+    24,
+    45
+   ]
+  },
+  "autumn": {
+   "cn": "秋",
+   "days": [
+    46,
+    68
+   ]
+  },
+  "winter": {
+   "cn": "冬",
+   "days": [
+    69,
+    90
+   ]
+  }
+ },
+ "places": [
+  {
+   "id": "zhengmen",
+   "cn": "大观园正门",
+   "xz": [
+    0,
+    166
+   ],
+   "spot3D": [
+    0,
+    158
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": false
+  },
+  {
+   "id": "qujing",
+   "cn": "曲径通幽",
+   "xz": [
+    0,
+    136
+   ],
+   "spot3D": [
+    0,
+    136
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": false
+  },
+  {
+   "id": "qinfangting",
+   "cn": "沁芳亭",
+   "xz": [
+    4,
+    76
+   ],
+   "spot3D": [
+    4,
+    76
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": false
+  },
+  {
+   "id": "xiaoxiang",
+   "cn": "潇湘馆",
+   "xz": [
+    -86,
+    110
+   ],
+   "spot3D": [
+    -80,
+    114
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": true
+  },
+  {
+   "id": "daoxiang",
+   "cn": "稻香村",
+   "xz": [
+    -118,
+    38
+   ],
+   "spot3D": [
+    -112,
+    42
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": true
+  },
+  {
+   "id": "liaoting",
+   "cn": "蓼汀花溆",
+   "xz": [
+    -62,
+    -20
+   ],
+   "spot3D": [
+    -54,
+    -2
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": false
+  },
+  {
+   "id": "hengwu",
+   "cn": "蘅芜苑",
+   "xz": [
+    -92,
+    -80
+   ],
+   "spot3D": [
+    -90,
+    -72
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": true
+  },
+  {
+   "id": "xingqin",
+   "cn": "省亲别墅",
+   "xz": [
+    0,
+    -50
+   ],
+   "spot3D": [
+    0,
+    -38
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": false
+  },
+  {
+   "id": "yihong",
+   "cn": "怡红院",
+   "xz": [
+    82,
+    94
+   ],
+   "spot3D": [
+    82,
+    102
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": false
+  },
+  {
+   "id": "qinfangzha",
+   "cn": "沁芳闸",
+   "xz": [
+    104,
+    -140
+   ],
+   "spot3D": [
+    102,
+    -126
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": false
+  },
+  {
+   "id": "dicui",
+   "cn": "滴翠亭",
+   "xz": [
+    36,
+    30
+   ],
+   "spot3D": [
+    66,
+    36
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": false
+  },
+  {
+   "id": "qiushuang",
+   "cn": "秋爽斋",
+   "xz": [
+    108,
+    38
+   ],
+   "spot3D": [
+    100,
+    38
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": true
+  },
+  {
+   "id": "ouxiang",
+   "cn": "藕香榭",
+   "xz": [
+    -38,
+    34
+   ],
+   "spot3D": [
+    -41.5,
+    29
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": true
+  },
+  {
+   "id": "nuanxiang",
+   "cn": "暖香坞",
+   "xz": [
+    -76,
+    46
+   ],
+   "spot3D": [
+    -74,
+    40
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": true
+  },
+  {
+   "id": "zilingzhou",
+   "cn": "紫菱洲",
+   "xz": [
+    64,
+    8
+   ],
+   "spot3D": [
+    74,
+    10
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": true
+  },
+  {
+   "id": "longcui",
+   "cn": "栊翠庵",
+   "xz": [
+    64,
+    -100
+   ],
+   "spot3D": [
+    62,
+    -90
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": true
+  },
+  {
+   "id": "luxue",
+   "cn": "芦雪庵",
+   "xz": [
+    -56,
+    6
+   ],
+   "spot3D": [
+    -54,
+    -2
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": false
+  },
+  {
+   "id": "tubi",
+   "cn": "凸碧山庄",
+   "xz": [
+    -30,
+    -134
+   ],
+   "spot3D": [
+    -26,
+    -126
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": false
+  },
+  {
+   "id": "aojing",
+   "cn": "凹晶馆",
+   "xz": [
+    -56,
+    -92
+   ],
+   "spot3D": [
+    -44,
+    -84
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": false
+  },
+  {
+   "id": "hongxiang",
+   "cn": "红香圃",
+   "xz": [
+    38,
+    -52
+   ],
+   "spot3D": [
+    30,
+    -48
+   ],
+   "isNew": false,
+   "why": null,
+   "girlHome": true
+  },
+  {
+   "id": "miaohui",
+   "cn": "龙头寺",
+   "xz": [
+    112,
+    -66
+   ],
+   "spot3D": [
+    112,
+    -66
+   ],
+   "isNew": true,
+   "why": "游戏 GEV1501 晴雯：“我们府上附近的龙头寺今天晚上有庙会”；本作把寺搬进园内东侧空地（沁芳溪东岸、栊翠庵与秋爽斋之间），与佛门的栊翠庵同在园东；平日是寺，第45天晚上办庙集。原在城外玄真观的贾敬丹房也并在寺后。",
+   "girlHome": false
+  },
+  {
+   "id": "kaochang",
+   "cn": "试院",
+   "xz": [
+    -46,
+    152
+   ],
+   "spot3D": [
+    -46,
+    152
+   ],
+   "isNew": true,
+   "why": "游戏结局（ENDGAME）宝玉“明天即将赴考”，第91天清晨出门应试；考场设在正门内西侧空地，考完即出正门，合情理。平日兼作家塾（游戏“东阳塾”，原著第9回贾氏义学离府不远），贾代儒在此授课、李纨送贾兰来上学。",
+   "girlHome": false
+  }
+ ],
+ "statuses": {
+  "offstage": "不在场（隐藏/置灰）",
+  "sick": "卧病（在自己住处）",
+  "pending": "未入园、在贾母处待引见",
+  "held": "被扣着（迎春阶段7夜里在紫菱洲密室）",
+  "apparition": "显形（可卿阶段99）"
+ },
+ "ending": {
+  "day": 91,
+  "hour": 5,
+  "place": "kaochang",
+  "who": [
+   "baoyu"
+  ],
+  "src": "★",
+  "ref": [
+   "GEV0215",
+   "GEV0414"
+  ],
+  "note": "游戏 ENDGAME：第90天夜里“明天即将赴考”，隔日清晨（hour=5 巳时）出门应试；考场设在园中试院"
+ },
+ "roster": [
+  {
+   "id": "xifeng",
+   "name": "王熙凤",
+   "short": "凤姐",
+   "home": "nuanxiang",
+   "color": "#C2185B",
+   "group": "heroine",
+   "role": null,
+   "follow": null,
+   "in3D": true,
+   "stageFlag": "flag01",
+   "favorFlag": null,
+   "defaultStage": 0,
+   "stages": [
+    {
+     "v": 0,
+     "label": "开场前"
+    },
+    {
+     "v": 1,
+     "label": "约宝玉未时来蓼风轩"
+    },
+    {
+     "v": 2,
+     "label": "在荣府大殿/园门/蓼风轩找宝玉"
+    },
+    {
+     "v": 3,
+     "label": "约在怡红院后院交宝物"
+    },
+    {
+     "v": 4,
+     "label": "风月宝鉴（凤姐不出场）"
+    },
+    {
+     "v": 5,
+     "label": "太虚幻境之梦"
+    },
+    {
+     "v": 6,
+     "label": "夜约蓼风轩（凤姐不在家）"
+    },
+    {
+     "v": 71,
+     "label": "凤姐夜访缀锦阁"
+    },
+    {
+     "v": 8,
+     "label": "园门相遇"
+    },
+    {
+     "v": 9,
+     "label": "蓼风轩请安"
+    },
+    {
+     "v": 10,
+     "label": "荣府缺钱，托付宝玉"
+    },
+    {
+     "v": 11,
+     "label": "缀锦阁书房相候"
+    },
+    {
+     "v": 12,
+     "label": "问包勇"
+    },
+    {
+     "v": 13,
+     "label": "问迎春"
+    },
+    {
+     "v": 14,
+     "label": "聚宝阁盗宝"
+    },
+    {
+     "v": 15,
+     "label": "献宝"
+    },
+    {
+     "v": 16,
+     "label": "府中出大事"
+    },
+    {
+     "v": 17,
+     "label": "识破凤姐阴谋"
+    },
+    {
+     "v": 18,
+     "label": "尤二姐投井"
+    },
+    {
+     "v": 20,
+     "label": "不盗宝线·尤二姐不见"
+    },
+    {
+     "v": 21,
+     "label": "不盗宝线·午时凤姐外出"
+    },
+    {
+     "v": 22,
+     "label": "捉贾琏"
+    },
+    {
+     "v": 24,
+     "label": "贾母处对质"
+    },
+    {
+     "v": 30,
+     "label": "质问凤姐"
+    },
+    {
+     "v": 90,
+     "label": "质问之后"
+    },
+    {
+     "v": 99,
+     "label": "贾母处对质之后（失势）"
+    }
+   ]
+  },
+  {
+   "id": "daiyu",
+   "name": "林黛玉",
+   "short": "黛玉",
+   "home": "xiaoxiang",
+   "color": "#4F8A6B",
+   "group": "heroine",
+   "role": null,
+   "follow": null,
+   "in3D": true,
+   "stageFlag": "flag03",
+   "favorFlag": "flag90",
+   "defaultStage": 3,
+   "stages": [
+    {
+     "v": 0,
+     "label": "未入园（day≤3 未到府；之后暂住贾母处待引见）"
+    },
+    {
+     "v": 1,
+     "label": "初进园病倒"
+    },
+    {
+     "v": 2,
+     "label": "病中（紫鹃挡驾）"
+    },
+    {
+     "v": 3,
+     "label": "病愈"
+    },
+    {
+     "v": 4,
+     "label": "问“伴”之后"
+    },
+    {
+     "v": 5,
+     "label": "厢房相见后"
+    },
+    {
+     "v": 6,
+     "label": "约好出游"
+    },
+    {
+     "v": 10,
+     "label": "出游之后（沁芳亭/串门）"
+    },
+    {
+     "v": 11,
+     "label": "沁芳亭再遇"
+    },
+    {
+     "v": 12,
+     "label": "沁芳亭论诗"
+    },
+    {
+     "v": 20,
+     "label": "同游庙会（第45天晚上龙头寺）"
+    },
+    {
+     "v": 30,
+     "label": "赌气（初）"
+    },
+    {
+     "v": 37,
+     "label": "赌气（将和好）"
+    },
+    {
+     "v": 40,
+     "label": "定情"
+    },
+    {
+     "v": 50,
+     "label": "伤心（宝玉选了宝钗）"
+    },
+    {
+     "v": 91,
+     "label": "沁芳源别后（结局向，卧病）"
+    },
+    {
+     "v": 92,
+     "label": "别后仍卧病（紫鹃挡驾，线已终）"
+    }
+   ]
+  },
+  {
+   "id": "miaoyu",
+   "name": "妙玉",
+   "short": "妙玉",
+   "home": "longcui",
+   "color": "#455A64",
+   "group": "heroine",
+   "role": null,
+   "follow": null,
+   "in3D": true,
+   "stageFlag": "flag05",
+   "favorFlag": "flag93",
+   "defaultStage": 0,
+   "stages": [
+    {
+     "v": 0,
+     "label": "未相识"
+    },
+    {
+     "v": 1,
+     "label": "初遇"
+    },
+    {
+     "v": 2,
+     "label": "藕香榭再遇"
+    },
+    {
+     "v": 3,
+     "label": "出上联"
+    },
+    {
+     "v": 4,
+     "label": "对句（一）"
+    },
+    {
+     "v": 5,
+     "label": "对句（二）"
+    },
+    {
+     "v": 6,
+     "label": "梦中得句"
+    },
+    {
+     "v": 7,
+     "label": "对出下联"
+    },
+    {
+     "v": 8,
+     "label": "禅房叙谈"
+    },
+    {
+     "v": 9,
+     "label": "风动叶动"
+    },
+    {
+     "v": 10,
+     "label": "修禅"
+    },
+    {
+     "v": 11,
+     "label": "心事"
+    }
+   ]
+  },
+  {
+   "id": "baochai",
+   "name": "薛宝钗",
+   "short": "宝钗",
+   "home": "hengwu",
+   "color": "#D4A017",
+   "group": "heroine",
+   "role": null,
+   "follow": null,
+   "in3D": true,
+   "stageFlag": "flag07",
+   "favorFlag": "flag91",
+   "defaultStage": 1,
+   "stages": [
+    {
+     "v": 0,
+     "label": "未拜访（薛蟠在）"
+    },
+    {
+     "v": 1,
+     "label": "厢房相见"
+    },
+    {
+     "v": 2,
+     "label": "劝他多陪黛玉、催回去准备考试"
+    },
+    {
+     "v": 3,
+     "label": "约出游"
+    },
+    {
+     "v": 4,
+     "label": "弹琴（一）"
+    },
+    {
+     "v": 5,
+     "label": "弹琴（二）、赠琴谱"
+    },
+    {
+     "v": 10,
+     "label": "庙会之后（第45天晚上龙头寺）"
+    },
+    {
+     "v": 11,
+     "label": "沁芳源戏水（被黛玉撞见）"
+    },
+    {
+     "v": 12,
+     "label": "定情"
+    },
+    {
+     "v": 15,
+     "label": "弃救之后（落水由薛蟠救回，宝钗线停住）"
+    }
+   ]
+  },
+  {
+   "id": "yingchun",
+   "name": "贾迎春",
+   "short": "迎春",
+   "home": "zilingzhou",
+   "color": "#9575CD",
+   "group": "heroine",
+   "role": null,
+   "follow": null,
+   "in3D": true,
+   "stageFlag": "flag09",
+   "favorFlag": "flag96",
+   "defaultStage": 0,
+   "stages": [
+    {
+     "v": 0,
+     "label": "未探望"
+    },
+    {
+     "v": 1,
+     "label": "孙绍祖初现"
+    },
+    {
+     "v": 2,
+     "label": "孙绍祖纠缠"
+    },
+    {
+     "v": 3,
+     "label": "宝玉被打"
+    },
+    {
+     "v": 4,
+     "label": "再探"
+    },
+    {
+     "v": 5,
+     "label": "哭泣"
+    },
+    {
+     "v": 6,
+     "label": "诉苦"
+    },
+    {
+     "v": 7,
+     "label": "揭出紫菱洲密室（孙绍祖夜夜折磨）"
+    },
+    {
+     "v": 10,
+     "label": "湘云相助救回"
+    },
+    {
+     "v": 20,
+     "label": "薛蟠相助救回"
+    },
+    {
+     "v": 99,
+     "label": "薛蟠线·第90天被薛蟠欺负后哭诉"
+    }
+   ]
+  },
+  {
+   "id": "liwan",
+   "name": "李纨",
+   "short": "李纨",
+   "home": "daoxiang",
+   "color": "#8D6E63",
+   "group": "heroine",
+   "role": null,
+   "follow": null,
+   "in3D": true,
+   "stageFlag": "flag11",
+   "favorFlag": "flag94",
+   "defaultStage": 0,
+   "stages": [
+    {
+     "v": 0,
+     "label": "贾兰顽皮"
+    },
+    {
+     "v": 1,
+     "label": "帮嫂子的忙"
+    },
+    {
+     "v": 2,
+     "label": "答应照顾贾兰"
+    },
+    {
+     "v": 3,
+     "label": "教贾兰"
+    },
+    {
+     "v": 4,
+     "label": "天天来教"
+    },
+    {
+     "v": 5,
+     "label": "教贾兰临帖（被画花脸）"
+    },
+    {
+     "v": 10,
+     "label": "定情"
+    }
+   ]
+  },
+  {
+   "id": "yuanyang",
+   "name": "鸳鸯",
+   "short": "鸳鸯",
+   "home": "xingqin",
+   "color": "#00897B",
+   "group": "heroine",
+   "role": null,
+   "follow": null,
+   "in3D": true,
+   "stageFlag": "flag13",
+   "favorFlag": "flag97",
+   "defaultStage": 0,
+   "stages": [
+    {
+     "v": 0,
+     "label": "沁芳亭独泣"
+    },
+    {
+     "v": 1,
+     "label": "聚宝阁之后"
+    },
+    {
+     "v": 2,
+     "label": "蓼风轩撞见之后"
+    },
+    {
+     "v": 3,
+     "label": "求宝玉相助"
+    },
+    {
+     "v": 4,
+     "label": "找贾赦说情"
+    },
+    {
+     "v": 5,
+     "label": "仍被欺负"
+    },
+    {
+     "v": 6,
+     "label": "贾赦训斥贾琏"
+    },
+    {
+     "v": 7,
+     "label": "稍安"
+    },
+    {
+     "v": 8,
+     "label": "沁芳亭再泣之后"
+    },
+    {
+     "v": 9,
+     "label": "夜访缀锦阁"
+    },
+    {
+     "v": 10,
+     "label": "定情"
+    },
+    {
+     "v": 90,
+     "label": "鸳鸯出走（下落不明至终局）"
+    }
+   ]
+  },
+  {
+   "id": "xiangyun",
+   "name": "史湘云",
+   "short": "湘云",
+   "home": "hongxiang",
+   "color": "#F4511E",
+   "group": "heroine",
+   "role": null,
+   "follow": null,
+   "in3D": true,
+   "stageFlag": "flag15",
+   "favorFlag": "flag95",
+   "defaultStage": 2,
+   "stages": [
+    {
+     "v": 0,
+     "label": "奔丧未归"
+    },
+    {
+     "v": 1,
+     "label": "等她回府（冷却10天）"
+    },
+    {
+     "v": 2,
+     "label": "回府·舞剑"
+    },
+    {
+     "v": 3,
+     "label": "再看练剑"
+    },
+    {
+     "v": 4,
+     "label": "约每天早来"
+    },
+    {
+     "v": 5,
+     "label": "晨练（一）"
+    },
+    {
+     "v": 6,
+     "label": "晨练（二）"
+    },
+    {
+     "v": 7,
+     "label": "晨练（三）"
+    },
+    {
+     "v": 8,
+     "label": "晨练（四）"
+    },
+    {
+     "v": 9,
+     "label": "晨练（五）"
+    },
+    {
+     "v": 10,
+     "label": "晨练（六）"
+    },
+    {
+     "v": 11,
+     "label": "夜遇终南仙境"
+    },
+    {
+     "v": 12,
+     "label": "寻剑谱"
+    },
+    {
+     "v": 13,
+     "label": "得剑谱"
+    },
+    {
+     "v": 14,
+     "label": "湘云外出不见"
+    },
+    {
+     "v": 15,
+     "label": "定情"
+    }
+   ]
+  },
+  {
+   "id": "youerjie",
+   "name": "尤二姐",
+   "short": "尤二姐",
+   "home": "nuanxiang",
+   "color": "#EC407A",
+   "group": "heroine",
+   "role": null,
+   "follow": null,
+   "in3D": false,
+   "stageFlag": "flag17",
+   "favorFlag": null,
+   "defaultStage": 0,
+   "stages": [
+    {
+     "v": 0,
+     "label": "住蓼风轩西厢"
+    },
+    {
+     "v": 2,
+     "label": "与宝玉相识"
+    },
+    {
+     "v": 10,
+     "label": "从贾母处救出，藏身西厢"
+    },
+    {
+     "v": 11,
+     "label": "柳湘莲得知"
+    },
+    {
+     "v": 12,
+     "label": "决意随柳湘莲"
+    },
+    {
+     "v": 50,
+     "label": "凤姐盗宝时"
+    },
+    {
+     "v": 51,
+     "label": "不盗宝线·西厢不见人"
+    },
+    {
+     "v": 52,
+     "label": "湘云打听（一）"
+    },
+    {
+     "v": 53,
+     "label": "湘云打听（二）"
+    },
+    {
+     "v": 54,
+     "label": "湘云打听（三）"
+    },
+    {
+     "v": 55,
+     "label": "仍无消息"
+    },
+    {
+     "v": 80,
+     "label": "随柳湘莲离府"
+    },
+    {
+     "v": 90,
+     "label": "夜见宝玉之后"
+    },
+    {
+     "v": 95,
+     "label": "投井身亡"
+    },
+    {
+     "v": 96,
+     "label": "冤魂入梦之后"
+    },
+    {
+     "v": 99,
+     "label": "死讯（不盗宝线）"
+    }
+   ]
+  },
+  {
+   "id": "yuanchun",
+   "name": "贾元春",
+   "short": "元春",
+   "home": "xingqin",
+   "color": "#6A1B9A",
+   "group": "heroine",
+   "role": null,
+   "follow": null,
+   "in3D": true,
+   "stageFlag": "flag19",
+   "favorFlag": null,
+   "defaultStage": 2,
+   "stages": [
+    {
+     "v": 0,
+     "label": "未回府（游戏中不出场）"
+    },
+    {
+     "v": 1,
+     "label": "得知将省亲"
+    },
+    {
+     "v": 2,
+     "label": "回府相见"
+    },
+    {
+     "v": 3,
+     "label": "讲宫中事（一）"
+    },
+    {
+     "v": 4,
+     "label": "讲宫中事（二）"
+    },
+    {
+     "v": 5,
+     "label": "督宝玉读书"
+    },
+    {
+     "v": 11,
+     "label": "撞见秦钟（一）"
+    },
+    {
+     "v": 21,
+     "label": "撞见秦钟（二）"
+    },
+    {
+     "v": 22,
+     "label": "姐弟谈心"
+    },
+    {
+     "v": 98,
+     "label": "已回去（秦钟线）"
+    },
+    {
+     "v": 99,
+     "label": "已回去"
+    }
+   ]
+  },
+  {
+   "id": "xiren",
+   "name": "袭人",
+   "short": "袭人",
+   "home": "yihong",
+   "color": "#5C6BC0",
+   "group": "heroine",
+   "role": null,
+   "follow": null,
+   "in3D": true,
+   "stageFlag": "flag21",
+   "favorFlag": "flag92",
+   "defaultStage": 0,
+   "stages": [
+    {
+     "v": 0,
+     "label": "日常服侍"
+    },
+    {
+     "v": 1,
+     "label": "晨起（一）"
+    },
+    {
+     "v": 2,
+     "label": "晨起（二）"
+    },
+    {
+     "v": 3,
+     "label": "晨起（三）"
+    },
+    {
+     "v": 4,
+     "label": "晨起（四）"
+    },
+    {
+     "v": 10,
+     "label": "定情"
+    }
+   ]
+  },
+  {
+   "id": "qingwen",
+   "name": "晴雯",
+   "short": "晴雯",
+   "home": "yihong",
+   "color": "#29B6F6",
+   "group": "heroine",
+   "role": null,
+   "follow": null,
+   "in3D": true,
+   "stageFlag": "flag29",
+   "favorFlag": null,
+   "defaultStage": 0,
+   "stages": [
+    {
+     "v": 0,
+     "label": "初见"
+    },
+    {
+     "v": 1,
+     "label": "相熟之后"
+    }
+   ]
+  },
+  {
+   "id": "qinkeqing",
+   "name": "秦可卿",
+   "short": "可卿",
+   "home": "tubi",
+   "color": "#B0BEC5",
+   "group": "heroine",
+   "role": null,
+   "follow": null,
+   "in3D": false,
+   "stageFlag": "flag33",
+   "favorFlag": null,
+   "defaultStage": 1,
+   "stages": [
+    {
+     "v": 0,
+     "label": "未入梦"
+    },
+    {
+     "v": 1,
+     "label": "初梦"
+    },
+    {
+     "v": 2,
+     "label": "梦（二）"
+    },
+    {
+     "v": 3,
+     "label": "梦（三）"
+    },
+    {
+     "v": 4,
+     "label": "梦（四）"
+    },
+    {
+     "v": 5,
+     "label": "梦（若干次之后）"
+    },
+    {
+     "v": 6,
+     "label": "梦（六）"
+    },
+    {
+     "v": 7,
+     "label": "梦（七）"
+    },
+    {
+     "v": 8,
+     "label": "梦满七次以上"
+    },
+    {
+     "v": 9,
+     "label": "梦（九）"
+    },
+    {
+     "v": 10,
+     "label": "八梦俱全"
+    },
+    {
+     "v": 99,
+     "label": "下凡再续一日之缘"
+    }
+   ]
+  },
+  {
+   "id": "zijuan",
+   "name": "紫鹃",
+   "short": "紫鹃",
+   "home": "xiaoxiang",
+   "color": "#7D9A84",
+   "group": "maid",
+   "role": null,
+   "follow": "daiyu",
+   "in3D": true,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "yinger",
+   "name": "莺儿",
+   "short": "莺儿",
+   "home": "hengwu",
+   "color": "#CABF8A",
+   "group": "maid",
+   "role": null,
+   "follow": "baochai",
+   "in3D": true,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "pinger",
+   "name": "平儿",
+   "short": "平儿",
+   "home": "nuanxiang",
+   "color": "#D6A7A0",
+   "group": "maid",
+   "role": null,
+   "follow": "xifeng",
+   "in3D": true,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "mingyan",
+   "name": "茗烟",
+   "short": "茗烟",
+   "home": "yihong",
+   "color": "#6A6F78",
+   "group": "maid",
+   "role": "male",
+   "follow": "baoyu",
+   "in3D": true,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "xueyan",
+   "name": "雪雁",
+   "short": "雪雁",
+   "home": "xiaoxiang",
+   "color": "#A9C3AD",
+   "group": "maid",
+   "role": null,
+   "follow": "daiyu",
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "shishu",
+   "name": "侍书",
+   "short": "侍书",
+   "home": "qiushuang",
+   "color": "#E8C98F",
+   "group": "maid",
+   "role": null,
+   "follow": "tanchun",
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "siqi",
+   "name": "司棋",
+   "short": "司棋",
+   "home": "zilingzhou",
+   "color": "#8A7A9A",
+   "group": "maid",
+   "role": null,
+   "follow": "yingchun",
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "suyun",
+   "name": "素云",
+   "short": "素云",
+   "home": "daoxiang",
+   "color": "#B3A98C",
+   "group": "maid",
+   "role": null,
+   "follow": "liwan",
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "cuilv",
+   "name": "翠缕",
+   "short": "翠缕",
+   "home": "hongxiang",
+   "color": "#467A72",
+   "group": "maid",
+   "role": null,
+   "follow": "xiangyun",
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "ruhua",
+   "name": "入画",
+   "short": "入画",
+   "home": "ouxiang",
+   "color": "#8FA3B0",
+   "group": "maid",
+   "role": null,
+   "follow": "xichun",
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "hupo",
+   "name": "琥珀",
+   "short": "琥珀",
+   "home": "xingqin",
+   "color": "#B8860B",
+   "group": "maid",
+   "role": "maid",
+   "follow": "jiamu",
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "sheyue",
+   "name": "麝月",
+   "short": "麝月",
+   "home": "yihong",
+   "color": "#9C8FB8",
+   "group": "maid",
+   "role": "maid",
+   "follow": null,
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": 0,
+   "stages": []
+  },
+  {
+   "id": "baoyu",
+   "name": "贾宝玉",
+   "short": "宝玉",
+   "home": "yihong",
+   "color": "#8B1A1A",
+   "group": "player",
+   "role": "player",
+   "follow": null,
+   "in3D": true,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "tanchun",
+   "name": "贾探春",
+   "short": "探春",
+   "home": "qiushuang",
+   "color": "#D98A5F",
+   "group": "other",
+   "role": null,
+   "follow": null,
+   "in3D": true,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "xichun",
+   "name": "贾惜春",
+   "short": "惜春",
+   "home": "ouxiang",
+   "color": "#B7C9D6",
+   "group": "other",
+   "role": null,
+   "follow": null,
+   "in3D": true,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "xiangling",
+   "name": "香菱",
+   "short": "香菱",
+   "home": "hengwu",
+   "color": "#C78F9A",
+   "group": "other",
+   "role": null,
+   "follow": null,
+   "in3D": true,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "jiamu",
+   "name": "贾母",
+   "short": "贾母",
+   "home": "xingqin",
+   "color": "#6F3B45",
+   "group": "elder",
+   "role": "elder",
+   "follow": null,
+   "in3D": true,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "wangfuren",
+   "name": "王夫人",
+   "short": "王夫人",
+   "home": "tubi",
+   "color": "#7A6A58",
+   "group": "elder",
+   "role": "elder",
+   "follow": null,
+   "in3D": true,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "jiazheng",
+   "name": "贾政",
+   "short": "贾政",
+   "home": "tubi",
+   "color": "#415A74",
+   "group": "elder",
+   "role": "elder",
+   "follow": null,
+   "in3D": true,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "jialan",
+   "name": "贾兰",
+   "short": "贾兰",
+   "home": "daoxiang",
+   "color": "#8D9479",
+   "group": "maid",
+   "role": null,
+   "follow": "liwan",
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "liuxianglian",
+   "name": "柳湘莲",
+   "short": "柳湘莲",
+   "home": "qujing",
+   "color": "#5A6B7A",
+   "group": "male",
+   "role": "male",
+   "follow": null,
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "qinzhong",
+   "name": "秦钟",
+   "short": "秦钟",
+   "home": "kaochang",
+   "color": "#6F8FA0",
+   "group": "male",
+   "role": "male",
+   "follow": null,
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "xuepan",
+   "name": "薛蟠",
+   "short": "薛蟠",
+   "home": "kaochang",
+   "color": "#7A5A3A",
+   "group": "male",
+   "role": "male",
+   "follow": null,
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "sunshaozu",
+   "name": "孙绍祖",
+   "short": "孙绍祖",
+   "home": "kaochang",
+   "color": "#4A3A3A",
+   "group": "male",
+   "role": "male",
+   "follow": null,
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "jialian",
+   "name": "贾琏",
+   "short": "贾琏",
+   "home": "zhengmen",
+   "color": "#5A4A6A",
+   "group": "male",
+   "role": "male",
+   "follow": null,
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "jiashe",
+   "name": "贾赦",
+   "short": "贾赦",
+   "home": "liaoting",
+   "color": "#5A3A2A",
+   "group": "elder",
+   "role": "elder",
+   "follow": null,
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "jiajing",
+   "name": "贾敬",
+   "short": "贾敬",
+   "home": "miaohui",
+   "color": "#6A6A5A",
+   "group": "elder",
+   "role": "elder",
+   "follow": null,
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "baoyong",
+   "name": "包勇",
+   "short": "包勇",
+   "home": "zhengmen",
+   "color": "#6A5A4A",
+   "group": "male",
+   "role": "male",
+   "follow": null,
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "jiadairu",
+   "name": "贾代儒",
+   "short": "贾代儒",
+   "home": "kaochang",
+   "color": "#5A5A5A",
+   "group": "elder",
+   "role": "elder",
+   "follow": null,
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "jiayucun",
+   "name": "贾雨村",
+   "short": "贾雨村",
+   "home": "kaochang",
+   "color": "#4A5A6A",
+   "group": "male",
+   "role": "male",
+   "follow": null,
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "jiarui",
+   "name": "贾瑞",
+   "short": "贾瑞",
+   "home": "kaochang",
+   "color": "#7A6A4A",
+   "group": "male",
+   "role": "male",
+   "follow": null,
+   "in3D": false,
+   "stageFlag": null,
+   "favorFlag": null,
+   "defaultStage": null,
+   "stages": []
+  },
+  {
+   "id": "miaomiao",
+   "name": "渺渺真人",
+   "short": "渺渺真人",
+   "home": "qujing",
+   "color": "#9A9A7A",
+   "group": "male",
+   "role": "male",
+   "follow": null,
+   "in3D": false,
+   "stageFlag": "flag27",
+   "favorFlag": null,
+   "defaultStage": 0,
+   "stages": [
+    {
+     "v": 0,
+     "label": "未现身"
+    },
+    {
+     "v": 1,
+     "label": "曲径再见"
+    },
+    {
+     "v": 2,
+     "label": "天仙宝境"
+    },
+    {
+     "v": 3,
+     "label": "沁芳源"
+    },
+    {
+     "v": 4,
+     "label": "聚宝阁"
+    },
+    {
+     "v": 99,
+     "label": "云游去了"
+    }
+   ]
+  }
+ ],
+ "standinRules": [
+  {
+   "rule": "xiren-sheyue-78-85",
+   "who": "xiren",
+   "whoName": "袭人",
+   "by": "sheyue",
+   "byName": "麝月",
+   "days": [
+    78,
+    85
+   ],
+   "when": null,
+   "scenes": [
+    "SLEEP",
+    "SICK",
+    "GEV0101",
+    "GEV0108",
+    "GEV04121",
+    "GEV05021",
+    "GEV0706",
+    "GEV1001"
+   ],
+   "deferred": [
+    "GEV1301",
+    "GEV1302",
+    "GEV1303",
+    "GEV1304"
+   ],
+   "resumeDay": 86,
+   "makeupFromDay": 86,
+   "note": "袭人第78–85天回家奔丧，原游戏里袭人的台词由麝月代说、袭人晨起四场私戏顺延到第86天后（原著第51回袭人回家省母、麝月上夜；第54回袭人母丧守孝）"
+  },
+  {
+   "rule": "yuanyang-hupo-gone",
+   "who": "yuanyang",
+   "whoName": "鸳鸯",
+   "by": "hupo",
+   "byName": "琥珀",
+   "days": [
+    1,
+    90
+   ],
+   "when": {
+    "stageOf": "yuanyang",
+    "in": [
+     90
+    ],
+    "flag": 13
+   },
+   "scenes": [
+    "GEV1002"
+   ],
+   "deferred": [],
+   "resumeDay": null,
+   "makeupFromDay": null,
+   "note": "鸳鸯失踪（flag13=90）后，GEV1002 里她来请元春的 2 句由琥珀代说（原著第49回琥珀替贾母传话叫人；第38回随侍贾母）"
+  }
+ ],
+ "displayHints": {
+  "standin": "whereIs 结果带 standin（被代演者：by/byName/scenes/when）或 standinFor（代演者：who/whoName/scenes/when）时，查看器标“代演”：如袭人第78–85天由麝月代说、鸳鸯失踪（阶段90）后 GEV1002 由琥珀代说。when 为条件代演的条件（某人阶段取值），没有 when 的按天数生效。snapshot(ctx).standin 列出此刻生效的代演规则。",
+  "allowBlocked": "whereIs 结果 allowBlocked:true 且 status=sick 时标“抱病出场”：原文就让她卧病时出来（如黛玉第20天到蓉珍丛祭可卿 GEV11011），人在事件地点、不在自己住处。",
+  "newPeople": "2026-12-19 新增：麝月（sheyue，怡红院，单写全天作息）、琥珀（hupo，跟随贾母）；都 in3D:false（3D 底座无模型）。",
+  "endingNev": "结局向 NEV（requires.ending，共 12 条：X-20–X-31）只在“此刻若结算”的结局相符时演（evalEnding + matchEnding；运行时用 nevEndingOk(ev, get)）；不在标准路线上，各自时刻见 nevEndingSlots()。台词用 nevLines(ev, {nev, flags}, season)：会按已演 NEV / 命名 flag 插入回响（echo）句。"
+ },
+ "endingRules": {
+  "note": "结局判定（只读复刻原游戏 CHECKHIGH/ENDTHEME，见 剧本/ending_rule.js；打包版 window.Zuoxi.evalEnding）。女主按 order 依次判定，后成立者覆盖前者；daiyu/baochai 只在中举且四宝在（HAPPYEND1）时出场，miaoyu 要四宝在，HAPPYEND2/BADEND2 只认 3–7 号（BADEND2 另认妙玉送别）。",
+  "kinds": [
+   {
+    "kind": "HAPPYEND1",
+    "label": "中举·四宝在"
+   },
+   {
+    "kind": "HAPPYEND2",
+    "label": "中举·四宝失（父被押）"
+   },
+   {
+    "kind": "BADEND2",
+    "label": "落榜·四宝在（顿悟离府）"
+   },
+   {
+    "kind": "BADEND1",
+    "label": "落榜·抄家"
+   }
+  ],
+  "girls": [
+   {
+    "order": 1,
+    "girl": "yuanyang",
+    "name": "鸳鸯",
+    "f31": 7,
+    "favorFlag": "flag97",
+    "lineFlag": "flag13",
+    "needSibao": false,
+    "needPass": false,
+    "cond": "0<flag13<90、flag97>85、skill7+6+4>650"
+   },
+   {
+    "order": 2,
+    "girl": "xiren",
+    "name": "袭人",
+    "f31": 6,
+    "favorFlag": "flag92",
+    "lineFlag": null,
+    "needSibao": false,
+    "needPass": false,
+    "cond": "flag92>85、skill2–7 都>150"
+   },
+   {
+    "order": 3,
+    "girl": "liwan",
+    "name": "李纨",
+    "f31": 3,
+    "favorFlag": "flag94",
+    "lineFlag": "flag11",
+    "needSibao": false,
+    "needPass": false,
+    "cond": "0<flag11<90、flag94>85、skill2+7+3>1000"
+   },
+   {
+    "order": 4,
+    "girl": "miaoyu",
+    "name": "妙玉",
+    "f31": 8,
+    "favorFlag": "flag93",
+    "lineFlag": "flag05",
+    "needSibao": true,
+    "needPass": false,
+    "cond": "四宝、0<flag05<90、flag93>85、skill5>500、skill2+7>400、skill6<350"
+   },
+   {
+    "order": 5,
+    "girl": "yingchun",
+    "name": "迎春",
+    "f31": 5,
+    "favorFlag": "flag96",
+    "lineFlag": "flag09",
+    "needSibao": false,
+    "needPass": false,
+    "cond": "0<flag09<90、flag96>85、skill7>400、skill4+6>500"
+   },
+   {
+    "order": 6,
+    "girl": "xiangyun",
+    "name": "湘云",
+    "f31": 4,
+    "favorFlag": "flag95",
+    "lineFlag": "flag15",
+    "needSibao": false,
+    "needPass": false,
+    "cond": "0<flag15<90、flag95>85、skill6>550、skill5+4>500"
+   },
+   {
+    "order": 7,
+    "girl": "baochai",
+    "name": "宝钗",
+    "f31": 2,
+    "favorFlag": "flag91",
+    "lineFlag": "flag07",
+    "needSibao": true,
+    "needPass": true,
+    "cond": "四宝、skill3>500、0<flag07<90、flag91>85、skill2+4+7>1300"
+   },
+   {
+    "order": 8,
+    "girl": "daiyu",
+    "name": "黛玉",
+    "f31": 1,
+    "favorFlag": "flag90",
+    "lineFlag": "flag03",
+    "needSibao": true,
+    "needPass": true,
+    "cond": "四宝、skill3>500、0<flag03<90、flag90>85、skill2–7 都>200、skill2+4+5>1400"
+   }
+  ]
+ }
+}

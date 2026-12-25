@@ -1,0 +1,595 @@
+[
+ {
+  "id": "zhengmen",
+  "cn": "大观园正门",
+  "game_place_id": "gate",
+  "x": 0,
+  "z": 121,
+  "door": [
+   0,
+   120
+  ],
+  "door_note": "正门",
+  "interior_id": null,
+  "rooms": [],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "qujing",
+  "cn": "曲径通幽",
+  "game_place_id": "rock",
+  "x": 0,
+  "z": 96,
+  "door": [
+   2,
+   110
+  ],
+  "door_note": "假山石洞口（开放）",
+  "interior_id": null,
+  "rooms": [],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "qinfangting",
+  "cn": "沁芳亭",
+  "game_place_id": "qinfang",
+  "x": 0.2,
+  "z": 52.2,
+  "door": [
+   0.11,
+   49.21
+  ],
+  "door_note": "桥亭（开放）",
+  "interior_id": null,
+  "rooms": [],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "xiaoxiang",
+  "cn": "潇湘馆",
+  "game_place_id": "xiaoxiang",
+  "x": -68,
+  "z": 92,
+  "door": [
+   -71.38,
+   93.14
+  ],
+  "door_note": "潇湘馆 · 明间书房",
+  "interior_id": "xiaoxiang_in",
+  "rooms": [
+   {
+    "name": "潇湘馆 · 明间书房",
+    "door": [
+     -71.38,
+     93.14
+    ],
+    "walk_in": true,
+    "e_door": null
+   },
+   {
+    "name": "潇湘馆 · 东间卧室",
+    "door": [
+     -68.26,
+     92.24
+    ],
+    "walk_in": true,
+    "e_door": null
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "daoxiang",
+  "cn": "稻香村",
+  "game_place_id": "daoxiang",
+  "x": -107,
+  "z": -65,
+  "door": [
+   -109,
+   -59.8
+  ],
+  "door_note": "稻香村 · 柴门",
+  "interior_id": "daoxiang_in",
+  "rooms": [
+   {
+    "name": "稻香村 · 茅屋",
+    "door": [
+     -109,
+     -71.4
+    ],
+    "walk_in": true,
+    "e_door": null
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "liaoting",
+  "cn": "蓼汀花溆",
+  "game_place_id": "huaxu",
+  "x": -62.5,
+  "z": -101,
+  "door": [
+   -62.5,
+   -96.55
+  ],
+  "door_note": "港洞南口（水路，开放）",
+  "interior_id": null,
+  "rooms": [],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "hengwu",
+  "cn": "蘅芜苑",
+  "game_place_id": "hengwu",
+  "x": -70,
+  "z": -145,
+  "door": [
+   -70,
+   -127.25
+  ],
+  "door_note": "蘅芜苑 · 院门",
+  "interior_id": "hengwu_in",
+  "rooms": [
+   {
+    "name": "蘅芜苑 · 清厦",
+    "door": [
+     -70,
+     -145.6
+    ],
+    "walk_in": true,
+    "e_door": null
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "xingqin",
+  "cn": "省亲别墅",
+  "game_place_id": "daguan",
+  "x": 0,
+  "z": -69,
+  "door": [
+   0,
+   -66.6
+  ],
+  "door_note": "大观楼 · 顾恩思义殿",
+  "interior_id": "daguan_in",
+  "rooms": [
+   {
+    "name": "大观楼 · 顾恩思义殿",
+    "door": [
+     0,
+     -68.2
+    ],
+    "walk_in": true,
+    "e_door": null
+   },
+   {
+    "name": "缀锦阁",
+    "door": [
+     32.99,
+     -84.35
+    ],
+    "walk_in": true,
+    "e_door": null
+   },
+   {
+    "name": "含芳阁",
+    "door": [
+     -32.99,
+     -84.35
+    ],
+    "walk_in": true,
+    "e_door": null
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "yihong",
+  "cn": "怡红院",
+  "game_place_id": "yihong",
+  "x": 104,
+  "z": 138,
+  "door": [
+   83.95,
+   158.05
+  ],
+  "door_note": "怡红院 · 院门",
+  "interior_id": "yihong_in",
+  "rooms": [
+   {
+    "name": "怡红院 · 正房",
+    "door": [
+     104,
+     142.1
+    ],
+    "walk_in": true,
+    "e_door": null
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "qinfangzha",
+  "cn": "沁芳闸",
+  "game_place_id": "qinfangzha",
+  "x": 70,
+  "z": 4,
+  "door": [
+   86.49,
+   6.63
+  ],
+  "door_note": "闸亭（开放）",
+  "interior_id": null,
+  "rooms": [],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "dicui",
+  "cn": "滴翠亭",
+  "game_place_id": "dicui",
+  "x": -63,
+  "z": 51,
+  "door": [
+   -63,
+   52.95
+  ],
+  "door_note": "游廊入口（开放）",
+  "interior_id": null,
+  "rooms": [],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "qiushuang",
+  "cn": "秋爽斋",
+  "game_place_id": "qiushuang",
+  "x": -86,
+  "z": 19,
+  "door": [
+   -86,
+   31.6
+  ],
+  "door_note": "秋爽斋 · 院门",
+  "interior_id": "qiushuang_in",
+  "rooms": [
+   {
+    "name": "秋爽斋 · 晓翠堂",
+    "door": [
+     -86,
+     17.2
+    ],
+    "walk_in": true,
+    "e_door": null
+   },
+   {
+    "name": "秋爽斋 · 探春屋",
+    "door": [
+     -96.7,
+     26
+    ],
+    "walk_in": true,
+    "e_door": null
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "ouxiang",
+  "cn": "藕香榭",
+  "game_place_id": "ouxiang",
+  "x": -78,
+  "z": -16,
+  "door": [
+   -74.5,
+   -16
+  ],
+  "door_note": "藕香榭",
+  "interior_id": "ouxiang_in",
+  "rooms": [
+   {
+    "name": "藕香榭",
+    "door": [
+     -74.7,
+     -16
+    ],
+    "walk_in": true,
+    "e_door": null
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "nuanxiang",
+  "cn": "暖香坞",
+  "game_place_id": "nuanxiang",
+  "x": -56,
+  "z": 23,
+  "door": [
+   -56,
+   35
+  ],
+  "door_note": "暖香坞 · 院门",
+  "interior_id": "nuanxiang_in",
+  "rooms": [
+   {
+    "name": "暖香坞 · 画室",
+    "door": [
+     -56,
+     18.3
+    ],
+    "walk_in": true,
+    "e_door": null
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "zilingzhou",
+  "cn": "紫菱洲",
+  "game_place_id": "zilingzhou",
+  "x": 99,
+  "z": -14,
+  "door": [
+   99,
+   -1
+  ],
+  "door_note": "紫菱洲 · 院门",
+  "interior_id": "zilingzhou_in",
+  "rooms": [
+   {
+    "name": "紫菱洲 · 缀锦楼（卧房）",
+    "door": [
+     98.5,
+     -15.2
+    ],
+    "walk_in": true,
+    "e_door": null
+   },
+   {
+    "name": "紫菱洲 · 东厢书房",
+    "door": [
+     109.14,
+     -10.5
+    ],
+    "walk_in": true,
+    "e_door": null
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "longcui",
+  "cn": "栊翠庵",
+  "game_place_id": "longcui",
+  "x": 105,
+  "z": 42,
+  "door": [
+   97.3,
+   44
+  ],
+  "door_note": "栊翠庵 · 山门",
+  "interior_id": "longcui_in",
+  "rooms": [
+   {
+    "name": "栊翠庵 · 佛殿",
+    "door": [
+     109.83,
+     44
+    ],
+    "walk_in": true,
+    "e_door": null
+   },
+   {
+    "name": "栊翠庵 · 东禅堂",
+    "door": [
+     103.2,
+     52.36
+    ],
+    "walk_in": true,
+    "e_door": null
+   },
+   {
+    "name": "栊翠庵 · 耳房",
+    "door": [
+     110.54,
+     52.75
+    ],
+    "walk_in": false,
+    "e_door": "E穿门可进"
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "luxue",
+  "cn": "芦雪庵",
+  "game_place_id": "luxue",
+  "x": -131,
+  "z": 0,
+  "door": [
+   -135.9,
+   0
+  ],
+  "door_note": "芦雪广",
+  "interior_id": "luxue_in",
+  "rooms": [
+   {
+    "name": "芦雪广 · 地炕屋",
+    "door": [
+     -134.15,
+     0
+    ],
+    "walk_in": true,
+    "e_door": null
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "tubi",
+  "cn": "凸碧山庄",
+  "game_place_id": "tubi",
+  "x": 80,
+  "z": -129,
+  "door": [
+   80,
+   -127.2
+  ],
+  "door_note": "凸碧山庄",
+  "interior_id": "tubi_in",
+  "rooms": [
+   {
+    "name": "凸碧山庄 · 敞厅",
+    "door": [
+     80,
+     -127.7
+    ],
+    "walk_in": true,
+    "e_door": null
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "aojing",
+  "cn": "凹晶馆",
+  "game_place_id": "aojing",
+  "x": 83,
+  "z": -83,
+  "door": [
+   83,
+   -81.7
+  ],
+  "door_note": "凹晶馆",
+  "interior_id": "aojing_in",
+  "rooms": [
+   {
+    "name": "凹晶馆",
+    "door": [
+     83,
+     -82.25
+    ],
+    "walk_in": true,
+    "e_door": null
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "hongxiang",
+  "cn": "红香圃",
+  "game_place_id": "hongxiang",
+  "x": 134,
+  "z": 66,
+  "door": [
+   137.5,
+   66
+  ],
+  "door_note": "敞厅前（开放）",
+  "interior_id": "hongxiang_in",
+  "rooms": [
+   {
+    "name": "红香圃 · 榆荫堂",
+    "door": [
+     138.7,
+     66
+    ],
+    "walk_in": true,
+    "e_door": null
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "miaohui",
+  "cn": "龙头寺",
+  "game_place_id": "miaohui",
+  "x": 128,
+  "z": 10,
+  "door": [
+   111,
+   10
+  ],
+  "door_note": "龙头寺 · 山门",
+  "interior_id": "miaohui_in",
+  "rooms": [
+   {
+    "name": "龙头寺 · 佛殿",
+    "door": [
+     137.83,
+     10
+    ],
+    "walk_in": true,
+    "e_door": null
+   },
+   {
+    "name": "龙头寺 · 东禅堂",
+    "door": [
+     127.7,
+     22.26
+    ],
+    "walk_in": true,
+    "e_door": null
+   },
+   {
+    "name": "龙头寺 · 耳房",
+    "door": [
+     135.04,
+     22.65
+    ],
+    "walk_in": false,
+    "e_door": "E穿门可进"
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ },
+ {
+  "id": "kaochang",
+  "cn": "试院",
+  "game_place_id": "kaochang",
+  "x": -29,
+  "z": 106,
+  "door": [
+   -18,
+   106
+  ],
+  "door_note": "试院 · 院门",
+  "interior_id": "kaochang_in",
+  "rooms": [
+   {
+    "name": "试院 · 讲堂",
+    "door": [
+     -26.33,
+     106
+    ],
+    "walk_in": true,
+    "e_door": null
+   }
+  ],
+  "has_plaque": true,
+  "enterable": true
+ }
+]
